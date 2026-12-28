@@ -1,0 +1,3 @@
+Python 3.12.16
+inspect-ai 0.3.298
+scikit-learn 1.8.0

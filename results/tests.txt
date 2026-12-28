@@ -1,0 +1,10 @@
+test_always_review (test_eval.Check.test_always_review) ... ok
+test_balance (test_eval.Check.test_balance) ... ok
+test_parser (test_eval.Check.test_parser) ... ok
+test_saved_predictions (test_eval.Check.test_saved_predictions) ... ok
+test_swap (test_eval.Check.test_swap) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.005s
+
+OK

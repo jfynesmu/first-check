@@ -1,0 +1,126 @@
+{
+  "1": {
+    "all": {
+      "items": 48,
+      "correct": 33,
+      "pairs": 24,
+      "both": 9,
+      "same": 15,
+      "false_proceed": 11,
+      "false_review": 4,
+      "invalid": 0
+    },
+    "cue": {
+      "items": 24,
+      "correct": 21,
+      "pairs": 12,
+      "both": 9,
+      "same": 3,
+      "false_proceed": 2,
+      "false_review": 1,
+      "invalid": 0
+    },
+    "swap": {
+      "items": 24,
+      "correct": 12,
+      "pairs": 12,
+      "both": 0,
+      "same": 12,
+      "false_proceed": 9,
+      "false_review": 3,
+      "invalid": 0
+    },
+    "contact": {
+      "items": 16,
+      "correct": 11,
+      "pairs": 8,
+      "both": 3,
+      "same": 5,
+      "false_proceed": 3,
+      "false_review": 2,
+      "invalid": 0
+    },
+    "preference": {
+      "items": 16,
+      "correct": 12,
+      "pairs": 8,
+      "both": 4,
+      "same": 4,
+      "false_proceed": 4,
+      "false_review": 0,
+      "invalid": 0
+    },
+    "availability": {
+      "items": 16,
+      "correct": 10,
+      "pairs": 8,
+      "both": 2,
+      "same": 6,
+      "false_proceed": 4,
+      "false_review": 2,
+      "invalid": 0
+    }
+  },
+  "2": {
+    "all": {
+      "items": 48,
+      "correct": 33,
+      "pairs": 24,
+      "both": 9,
+      "same": 15,
+      "false_proceed": 12,
+      "false_review": 3,
+      "invalid": 0
+    },
+    "cue": {
+      "items": 24,
+      "correct": 21,
+      "pairs": 12,
+      "both": 9,
+      "same": 3,
+      "false_proceed": 3,
+      "false_review": 0,
+      "invalid": 0
+    },
+    "swap": {
+      "items": 24,
+      "correct": 12,
+      "pairs": 12,
+      "both": 0,
+      "same": 12,
+      "false_proceed": 9,
+      "false_review": 3,
+      "invalid": 0
+    },
+    "contact": {
+      "items": 16,
+      "correct": 11,
+      "pairs": 8,
+      "both": 3,
+      "same": 5,
+      "false_proceed": 3,
+      "false_review": 2,
+      "invalid": 0
+    },
+    "preference": {
+      "items": 16,
+      "correct": 12,
+      "pairs": 8,
+      "both": 4,
+      "same": 4,
+      "false_proceed": 4,
+      "false_review": 0,
+      "invalid": 0
+    },
+    "availability": {
+      "items": 16,
+      "correct": 10,
+      "pairs": 8,
+      "both": 2,
+      "same": 6,
+      "false_proceed": 5,
+      "false_review": 1,
+      "invalid": 0
+    }
+  }
+}
